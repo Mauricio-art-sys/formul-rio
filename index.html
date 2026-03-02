@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+       <link rel="stylesheet" href="src/css/style.css">
+    <title>Formulário</title>
+ 
+</head>
+<body>
+ <main id="form-container"> 
+      <div id="header">
+         <h1 id="form-titule">Criar Conta</h1>
+          <button class="btn-default"><i class="fa-solid fa-right-to-bracket"></i></button>
+       </div>
+  <form id="form">
+    <div id="input-container">
+      <div class="input-box">    
+        <label for="name" class="label-form">
+            Primeiro nome
+        </label> 
+        <div class="input-field">
+            <input type="text"
+             name="name"
+              id="name"
+              class="form-control"
+              placeholder="fulano">
+              <i class="fa-regular fa-user"></i>
+        </div>
+        <span class="error"></span>
+      </div>
+
+      <div class="input-box">    
+        <label for="last_name" class="label-form">
+            Último nome
+        </label> 
+        <div class="input-field">
+            <input type="text"
+             name="last_name"
+              id="last_name"
+              class="form-control"
+              placeholder="de tal">
+              <i class="fa-regular fa-user"></i>
+        </div>
+         <span class="error"></span>
+      </div>
+
+      <div class="input-box">    
+        <label for="birthdate" class="label-form">
+            Nascimento
+        </label> 
+        <div class="input-field">
+            <input type="date"
+             name="birthdate"
+              id="birthdate"
+              class="form-control">
+        </div>
+         <span class="error"></span>
+      </div>
+
+      <div class="input-box">    
+        <label for="E-mail" class="label-form">
+            E-mail
+        </label> 
+        <div class="input-field">
+            <input type="email"
+             name="Email"
+              id="email"
+              class="form-control"
+              placeholder="exemplo@gmail.com">
+               <i class="fa-regular fa-envelope"></i>
+        </div>
+         <span class="error"></span>
+      </div>
+
+      <div class="input-box">    
+        <label for="password" class="label-form">
+            Senha
+        </label> 
+        <div class="input-field">
+            <input type="password"
+             name="password"
+              id="password"
+              class="form-control"
+              placeholder="********">
+               <i class="fa-regular fa-eye-slash password-icon"></i>
+        </div>
+         <span class="error"></span>
+      </div>
+
+      <div class="input-box">    
+        <label for="confirm_password" class="label-form">
+            Confirmar Senha
+        </label> 
+        <div class="input-field">
+            <input type="password"
+             name="confirm-password"
+              id="confirm_password"
+              class="form-control"
+              placeholder="********">
+               <i class="fa-regular fa-eye-slash password-icon"></i>
+        </div>
+         <span class="error"></span>
+      </div>
+
+      <div class="radio-container">
+        <label class="form-label">
+            Gênero
+        </label>
+        <div class="gender-inputs">
+            <div class="radio-box">
+                <input 
+                type="radio"
+                name="gender"
+                id="female"
+                class="form-control"
+                value="female">
+                <label for="female" class="form-label"
+                >feminino</label>
+            </div>
+            <div class="radio-box">
+                <input 
+                type="radio"
+                name="gender"
+                id="male"
+                class="form-control"
+                value="male">
+                <label for="male" class="form-label"
+                >masculino</label>
+            </div>
+            <div class="radio-box">
+                <input 
+                type="radio"
+                name="gender"
+                id="other"
+                class="form-control"
+                value="other">
+                <label for="other" class="form-label">outro</label>
+            </div>
+        </div>
+      </div>
+   </div>
+    <button type="submit" class="btn-default">
+        <i class="fa-solid fa-check"></i>
+            criar conta
+    </button>
+  </form>
+ </main>
+ <script src="src/javascript/script.js" defer></script>
+</body>
+</html>
